@@ -1,0 +1,4 @@
+{
+ "data": "{\"config_version\":1,\"panel_urls\":[\"https://app.tveotv.pw/edigital/youtubi/panelproyou/\"],\"update_urls\":[\"https://tveotv.github.io/tveotv-updates/edigital/update.json\",\"https://tveotv-updates.pages.dev/edigital/update.json\"],\"android\":{\"version_code\":1,\"version_name\":\"1.0.0\",\"apk_url\":\"https://app.tveotv.pw/edigital/edigital-1.0.0.apk\",\"sha256\":\"aeff11b9040950d00ae94f5d7721f65e73ded8539e8f5f67e35e2e261cd7407f\",\"obligatoria\":false,\"notas\":\"El mejor entretenimiento.\"}}",
+ "sig": "zvkDM85tjLJJoHblZoNlkzQIZpJmG6rjR1gLEvTjx/+k437hP7xJCvdP/5DkkrSCfyDC3DE29q2lHAIIjGxpAQ=="
+}
