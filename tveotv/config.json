@@ -1,6 +1,6 @@
 {
-  "config_version": 2,
-  "panel_urls": ["https://app.tveotv.pw/tveotv/tiviplus/panelproyou/"],
+  "config_version": 3,
+  "panel_urls": ["https://app.tveotv.pw/tveotv/tiviplus/panelprueba/"],
   "update_urls": [
     "https://tveotv.github.io/tveotv-updates/tveotv/update.json",
     "https://tveotv-updates.pages.dev/tveotv/update.json"
