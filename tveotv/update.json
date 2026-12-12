@@ -1,0 +1,4 @@
+{
+ "data": "{\"config_version\":1,\"panel_urls\":[\"https://app.tveotv.pw/tveotv/tiviplus/panelproyou/\"],\"update_urls\":[\"https://tveotv.github.io/tveotv-updates/tveotv/update.json\",\"https://tveotv-updates.pages.dev/tveotv/update.json\"],\"android\":{\"version_code\":15,\"version_name\":\"1.5.0\",\"apk_url\":\"https://github.com/TVEOTV/tveotv-updates/releases/download/tveotv-android-1.5.0/tveotv-1.5.0.apk\",\"sha256\":\"PEGA_AQUI_EL_SHA256_DEL_APK\",\"obligatoria\":false,\"notas\":\"Mejoras de estabilidad.\"},\"windows\":{\"version\":\"1.5.0\",\"installer_url\":\"https://github.com/TVEOTV/tveotv-updates/releases/download/tveotv-windows-1.5.0/tveotv-setup-1.5.0.exe\",\"sha256\":\"PEGA_AQUI_EL_SHA256_DEL_INSTALADOR\",\"obligatoria\":false,\"notas\":\"Mejoras de estabilidad.\"}}",
+ "sig": "+CyjDZXCOw0uymGQEhqvwg04nDdw4Q7IKX6v9BeuQh40t5OIgBzul9gaFeBGsROcsYg+76m5oJasUQcVTWVTCQ=="
+}
