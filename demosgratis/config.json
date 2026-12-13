@@ -1,0 +1,18 @@
+{
+    "config_version":  1,
+    "panel_urls":  [
+                       "https://app.tveotv.pw/demosgratis/youtubi/panelproyou/"
+                   ],
+    "update_urls":  [
+                        "https://tveotv.github.io/tveotv-updates/demosgratis/update.json",
+                        "https://tveotv-updates.pages.dev/demosgratis/update.json"
+                    ],
+    "android":  {
+                    "version_code":  1,
+                    "version_name":  "1.0.0",
+                    "apk_url":  "https://app.tveotv.pw/demosgratis/demosgratis-1.0.0.apk",
+                    "sha256":  "eb603a3508444be55a96d8ee625463af359b9fe22dd6aeda0a1b3df3b7f94733",
+                    "obligatoria":  false,
+                    "notas":  "Mejoras de servicio y estabilidad."
+                }
+}
