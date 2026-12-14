@@ -1,24 +1,26 @@
 {
-  "config_version": 5,
-  "panel_urls": ["https://app.tveotv.pw/tveotv/tiviplus/panelproyou/"],
-  "update_urls": [
-    "https://tveotv.github.io/tveotv-updates/tveotv/update.json",
-    "https://tveotv-updates.pages.dev/tveotv/update.json"
-  ],
-  "android": {
-    "version_code": 22,
-    "version_name": "1.0.21",
-    "apk_url": "https://app.tveotv.pw/tveotv/tiviplus/tveotv-1.0.21.apk",
-    "sha256": "c03f03c22097add632c5931a4daff1cab1ce428e15ca7e7a2cef8126e16ffc95",
-    "obligatoria": true,
-    "notas": "Actualización importante: mejora la conexión con el servicio."
-  },
-  "windows": {
-    "version": "1.0.8",
-    "version_code": 8,
-    "installer_url": "https://app.tveotv.pw/tveotv/tiviplus/TVEOTV_Setup_1.0.8.exe",
-    "sha256": "25bd622a3d7eebc5a043ff03d3b3fe9852ac8ef778deedb1e859345b17d7e769",
-    "obligatoria": true,
-    "notas": "Actualización importante: mejora la conexión con el servicio."
-  }
+    "config_version":  6,
+    "panel_urls":  [
+                       "https://app.tveotv.pw/tveotv/tiviplus/panelproyou/"
+                   ],
+    "update_urls":  [
+                        "https://tveotv.github.io/tveotv-updates/tveotv/update.json",
+                        "https://tveotv-updates.pages.dev/tveotv/update.json"
+                    ],
+    "android":  {
+                    "version_code":  1,
+                    "version_name":  "1.0.1",
+                    "apk_url":  "https://app.tveotv.pw/tveotv/youtubi/tveotv-1.0.1.apk",
+                    "sha256":  "0ddc519aa91d0a54cee49176e5a1f84a7174b6dc0c25090fce6f0fbafcc8cca2",
+                    "obligatoria":  false,
+                    "notas":  "Nueva apliación"
+                },
+    "windows":  {
+                    "version":  "1.0.0",
+                    "version_code":  1,
+                    "installer_url":  "https://app.tveotv.pw/tveotv/youtubi/TVEOTV_Setup_1.0.0.exe",
+                    "sha256":  "401b0536f6472102b7bb72b2ef2548bf4c8969d11da4b58aef9da3d83af72316",
+                    "obligatoria":  false,
+                    "notas":  "Nueva apliación"
+                }
 }
