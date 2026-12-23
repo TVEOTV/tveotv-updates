@@ -1,5 +1,5 @@
 {
-    "config_version":  11,
+    "config_version":  16,
     "panel_urls":  [
                        "https://app.tveotv.pw/tveotv/youtubi/panelproyou/"
                    ],
@@ -8,12 +8,12 @@
                         "https://tveotv-updates.pages.dev/tveotv/update.json"
                     ],
     "android":  {
-                    "version_code":  2,
+                    "version_code":  3,
                     "version_name":  "1.0.2",
                     "apk_url":  "https://app.tveotv.pw/tveotv/youtubi/tveotv-1.0.2.apk",
-                    "sha256":  "dc3de3f57634ca49c995b5d33640a9ab02ba7244888bfb64dd93f69f91143999",
+                    "sha256":  "b08b1de48bc0a40d3ee8079bb40148d9526eb4478840279669004989bcf295fe",
                     "obligatoria":  false,
-                    "notas":  "Mejoras DNS Seguro"
+                    "notas":  "Mejora nuevos modulos"
                 },
     "windows":  {
                     "version":  "1.0.1",
