@@ -1,5 +1,5 @@
 {
-    "config_version":  16,
+    "config_version":  17,
     "panel_urls":  [
                        "https://app.tveotv.pw/tveotv/youtubi/panelproyou/"
                    ],
@@ -8,10 +8,10 @@
                         "https://tveotv-updates.pages.dev/tveotv/update.json"
                     ],
     "android":  {
-                    "version_code":  3,
-                    "version_name":  "1.0.2",
-                    "apk_url":  "https://app.tveotv.pw/tveotv/youtubi/tveotv-1.0.2.apk",
-                    "sha256":  "b08b1de48bc0a40d3ee8079bb40148d9526eb4478840279669004989bcf295fe",
+                    "version_code":  4,
+                    "version_name":  "1.0.4",
+                    "apk_url":  "https://app.tveotv.pw/tveotv/youtubi/tveotv-1.0.4.apk",
+                    "sha256":  "9bf0b19c967ae694a9b77a8f9a8782d630998f5fb30bdbbb0c0efa731baa70f0",
                     "obligatoria":  false,
                     "notas":  "Mejora nuevos modulos"
                 },
