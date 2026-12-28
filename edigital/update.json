@@ -1,4 +1,4 @@
 {
- "data": "{\"config_version\":1,\"panel_urls\":[\"https://app.tveotv.pw/edigital/youtubi/panelproyou/\"],\"update_urls\":[\"https://tveotv.github.io/tveotv-updates/edigital/update.json\",\"https://tveotv-updates.pages.dev/edigital/update.json\"],\"android\":{\"version_code\":1,\"version_name\":\"1.0.0\",\"apk_url\":\"https://app.tveotv.pw/edigital/edigital-1.0.0.apk\",\"sha256\":\"aeff11b9040950d00ae94f5d7721f65e73ded8539e8f5f67e35e2e261cd7407f\",\"obligatoria\":false,\"notas\":\"El mejor entretenimiento.\"}}",
- "sig": "zvkDM85tjLJJoHblZoNlkzQIZpJmG6rjR1gLEvTjx/+k437hP7xJCvdP/5DkkrSCfyDC3DE29q2lHAIIjGxpAQ=="
+ "data": "{\"config_version\":2,\"panel_urls\":[\"https://app.tveotv.pw/edigital/youtubi/panelproyou/\"],\"update_urls\":[\"https://tveotv.github.io/tveotv-updates/edigital/update.json\",\"https://tveotv-updates.pages.dev/edigital/update.json\"],\"android\":{\"version_code\":2,\"version_name\":\"1.0.2\",\"apk_url\":\"https://app.tveotv.pw/edigital/edigital-1.0.2.apk\",\"sha256\":\"db41f7c68d5be3bf172d2653985fee473fe7bf1f6a9cd627b7c986f8c93265fc\",\"obligatoria\":false,\"notas\":\"El mejor entretenimiento.\"}}",
+ "sig": "78n3Ex7k8qrn5S+3DImOip1flg+rmfXMgyHQMNkvr5XCN+c9F0cGKmtgpbO96oUJ17aUGGkSz8cF1lV7qxX3Dg=="
 }
